@@ -28,3 +28,7 @@ Scripts do estudo/
 
 # Cache do Python criado ao rodar o RA.py ou os scripts do estudo
 __pycache__/
+
+# Cruzamento Reclame Aqui x Salesforce (CPF, código TOTVS, casos e OS dos clientes)
+Cruzamento SF/
+Cruzamento RA x SF*.xlsx
