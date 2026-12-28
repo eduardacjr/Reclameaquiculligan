@@ -32,3 +32,6 @@ __pycache__/
 # Cruzamento Reclame Aqui x Salesforce (CPF, código TOTVS, casos e OS dos clientes)
 Cruzamento SF/
 Cruzamento RA x SF*.xlsx
+
+# Análise de atendimento (Base analisada traz nome, CPF/CNPJ e texto das reclamações)
+Analise atendimento/
